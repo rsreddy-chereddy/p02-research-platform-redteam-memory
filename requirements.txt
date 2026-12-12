@@ -1,0 +1,10 @@
+langgraph>=0.2
+langchain-openai>=0.2
+langchain-google-vertexai>=2.0
+httpx>=0.27
+fastapi>=0.111
+uvicorn[standard]>=0.30
+mem0ai>=0.1          # optional long-term memory backend (falls back to local JSON store)
+logfire>=0.40        # optional observability (set LOGFIRE_TOKEN)
+pyrit>=0.4           # optional: Microsoft PyRIT red-teaming orchestrators
+pytest>=8
